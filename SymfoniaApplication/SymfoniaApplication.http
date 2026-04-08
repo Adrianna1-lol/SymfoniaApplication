@@ -1,0 +1,6 @@
+@SymfoniaApplication_HostAddress = http://localhost:5008
+
+GET {{SymfoniaApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
